@@ -22,6 +22,8 @@ df["emp_length"] = df["emp_length"].fillna("Unknown")
 df.loc[df["dti"] > 100, "dti"] = float("nan")
 print("Zero income:", (df["annual_inc"] == 0).sum())
 
+df.to_csv("data/loans_clean.csv", index=False)
+
 con = sqlite3.connect("loans.db")
 df.to_sql("loans", con, if_exists="replace", index=False)
 con.close()

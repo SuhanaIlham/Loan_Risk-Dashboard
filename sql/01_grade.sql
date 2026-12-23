@@ -13,3 +13,4 @@ ORDER by grade;
 -- Grades D to G are about 15% of loans but 29% of defaults.
 -- Recommendation: Add extra checks for grades D to G.
 -- Limitation: Grade G is a small group (245 loans).
+
