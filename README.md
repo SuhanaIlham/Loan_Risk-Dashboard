@@ -19,10 +19,9 @@ Which loan applications should get extra checks?
 - Add an affordability check for debt-to-income of 30 or above.
 
 ## Data
-Lending Club accepted loans (Kaggle). 36-month loans issued in 2015,
-Fully Paid or Charged Off: 283,026 loans. The raw file is not included,
-but the .pbix file holds the cleaned subset.
 Lending Club accepted loans, from Kaggle (listed as CC0: Public Domain).
+36-month loans issued in 2015, Fully Paid or Charged Off: 283,026 loans.
+The raw file is not included, but the .pbix file holds the cleaned subset.
 
 ## Method
 Python (filtering and cleaning), SQL (analysis), Power BI (DAX, slicers,
