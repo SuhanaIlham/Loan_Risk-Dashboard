@@ -39,7 +39,3 @@ You may need to update the data source path in Power BI.
 
 ## Limitations
 Historical US data. Results show links, not causes.
-
-## AI use
-I used Claude to guide my learning and draft code and text.
-I ran the work and checked the results myself.
