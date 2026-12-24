@@ -22,6 +22,7 @@ Which loan applications should get extra checks?
 Lending Club accepted loans (Kaggle). 36-month loans issued in 2015,
 Fully Paid or Charged Off: 283,026 loans. The raw file is not included,
 but the .pbix file holds the cleaned subset.
+Lending Club accepted loans, from Kaggle (listed as CC0: Public Domain).
 
 ## Method
 Python (filtering and cleaning), SQL (analysis), Power BI (DAX, slicers,
